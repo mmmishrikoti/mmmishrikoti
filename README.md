@@ -3,7 +3,35 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+- 💡 Building **AI-powered apps and full-stack products** — creator of **[VOYAGO](https://github.com/mmmishrikoti/VOYAGO--AI-powered-Trip-Assistant-APP)** (AI smart travel assistant) and **[EnergyIQ](https://github.com/mmmishrikoti/EnergyIQ)**.
+
+## 🚀 Featured Projects (Live from GitHub)
+## 🚀 Featured Projects (Live from GitHub)
+
+<table align="center" width="100%">
+  <thead>
+    <tr>
+      <th align="center" width="50%">🧭 VOYAGO — AI Trip Assistant</th>
+      <th align="center" width="50%">⚡ EnergyIQ</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/mmmishrikoti/VOYAGO--AI-powered-Trip-Assistant-APP">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=mmmishrikoti&repo=VOYAGO--AI-powered-Trip-Assistant-APP&theme=github_dark&hide_border=true&bg_color=0d1117" alt="VOYAGO Repository Card" width="100%" />
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/mmmishrikoti/EnergyIQ">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=mmmishrikoti&repo=EnergyIQ&theme=github_dark&hide_border=true&bg_color=0d1117" alt="EnergyIQ Repository Card" width="100%" />
+        </a>
+      </td>
+    </tr>
+</td>
+    </tr>
+  </tbody>
+</table>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
